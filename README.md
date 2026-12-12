@@ -19,7 +19,6 @@ Statische Seite ohne Build-Schritt: `index.html` im Browser öffnen oder den Ord
 ## Vor der Veröffentlichung
 
 - [ ] Platzhalter in `index.html` füllen: `[MIETPREIS AB]`
-- [ ] Team: Rollen und Kurztexte für Dario und Simeon (`[ROLLE]`, `[ZWEI SÄTZE …]`)
 - [ ] `impressum.html`: Anschrift, Geschäftsführer, nach Eintragung Handelsregister und USt-ID. Vor dem Notartermin gibt es rechtlich noch keine GmbH i. G., dann alle drei Gründer namentlich nennen
 - [ ] `datenschutz.html`: Entwurf für eine Seite ohne Cookies und Tracking, vor Veröffentlichung prüfen lassen
 - [ ] `og:image` in `index.html` auf die volle Adresse umstellen, sobald die Domain feststeht (`https://…/og.png`)
