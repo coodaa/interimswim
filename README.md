@@ -6,7 +6,7 @@ Statische Seite ohne Build-Schritt: `index.html` im Browser öffnen oder den Ord
 
 ## Inhalt
 
-- `index.html`: die Website, eine Seite, mit hellem und dunklem Farbschema
+- `index.html`: die Website (Konzept: mobile Becken auf Zeit für Kultur, Kommunen, Festivals, Sport), mit hellem und dunklem Farbschema
 - `impressum.html`, `datenschutz.html`: Rechtstexte, noch mit Platzhaltern
 - `og.png`: Vorschaubild, wenn der Link in WhatsApp, Mail oder LinkedIn geteilt wird
 - `logo/`: Logo-Varianten als SVG, Schrift in Pfade umgewandelt
@@ -18,7 +18,7 @@ Statische Seite ohne Build-Schritt: `index.html` im Browser öffnen oder den Ord
 
 ## Vor der Veröffentlichung
 
-- [ ] Platzhalter in `index.html` füllen: `[MIETPREIS AB]`
+- [ ] Platzhalter in `index.html` füllen: `[PREIS AB]`
 - [ ] `impressum.html`: Anschrift, Geschäftsführer, nach Eintragung Handelsregister und USt-ID. Vor dem Notartermin gibt es rechtlich noch keine GmbH i. G., dann alle drei Gründer namentlich nennen
 - [ ] `datenschutz.html`: Entwurf für eine Seite ohne Cookies und Tracking, vor Veröffentlichung prüfen lassen
 - [ ] `og:image` in `index.html` auf die volle Adresse umstellen, sobald die Domain feststeht (`https://…/og.png`)
